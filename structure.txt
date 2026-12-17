@@ -1,0 +1,26 @@
+project-name/
+├── README.md
+├── requirements.txt
+├── configs/
+│   ├── resnet_small.yaml
+│   ├── resnet_large.yaml
+│   ├── transformer_small.yaml
+│   └── transformer_large.yaml
+├── src/
+│   ├── models/
+│   │   ├── resnet.py
+│   │   └── transformer.py
+│   ├── data/
+│   │   └── dataset.py
+│   ├── train.py
+│   ├── evaluate.py
+│   └── utils.py
+├── experiments/
+│   └── logs/
+├── results/
+│   ├── tables/
+│   └── plots/
+├── notebooks/
+│   └── analysis.ipynb
+└── writeup/
+    └── report.pdf
